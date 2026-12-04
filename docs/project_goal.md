@@ -46,7 +46,7 @@ These come from literature and are reported as ranges with a sensitivity analysi
 ## Definition of done
 
 - One-page decision memo addressed to an insurer's care-management lead: target group (top *k*%), expected readmissions avoided and net benefit under stated assumptions, sensitivity range (including the hospital comparison row), limitations.
-- GitHub repo: README opens with the memo's conclusion, followed by SQL scripts and notebooks.
+- GitHub repo: README opens with the memo's conclusion, followed by the notebooks.
 - 2–3 resume bullets (question → method → result), with results stated as estimates under assumptions.
 
 ## Non-goals
@@ -57,7 +57,7 @@ Deployment; dashboard (Power BI deferred); claims about current care; HRRP penal
 
 | Week | Focus | Output |
 |---|---|---|
-| 1 (Dec 7–13) | Load data into DuckDB (file-backed), table design with IDS_mapping, cohort filters, descriptive readmission metrics in SQL | SQL scripts + cohort table + descriptive summary |
+| 1 (Dec 7–13) | Load data into DuckDB (file-backed), table design with IDS_mapping, cohort filters, descriptive readmission metrics in SQL | Data-checks notebook + cohort table + descriptive summary |
 | 2 (Dec 14–20) | Logistic regression, simple-rule baseline, GBM comparison; AUC and calibration | Modeling notebook |
 | 3 (Dec 21–27) | Capacity analysis (top *k*%), break-even check, sensitivity (incl. hospital row); HbA1c analysis (≤4 days) | Decision analysis + causal notebooks |
 | 4 (Dec 28–Jan 3) | Memo, README, resume bullets; buffer | Final deliverables |
