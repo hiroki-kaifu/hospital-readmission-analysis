@@ -33,6 +33,7 @@ The data cover 1999–2008; this project is a methods demonstration, not a state
 data/raw/          original UCI files (not tracked)
 data/processed/    derived files (not tracked)
 sql/               SQL scripts, run in numbered order
+scripts/           helper scripts (e.g. run_sql.py)
 notebooks/         analysis notebooks, numbered by step
 reports/figures/   figures used in the memo and README
 docs/              project goal and decision memo
@@ -44,4 +45,16 @@ docs/              project goal and decision memo
 python -m venv .venv
 .venv\Scripts\activate        # Windows
 pip install -r requirements.txt
+python scripts/run_sql.py     # builds data/readmission.duckdb from the raw files
 ```
+
+## Cohort
+
+| Step | Rows |
+|---|---|
+| All encounters | 101,766 |
+| First encounter per patient | 71,518 |
+| Excluding death / hospice discharges (final cohort) | 69,973 |
+
+30-day readmission rate in the cohort: 8.97% (6,277 / 69,973).
+Strack et al. (2014) applied the same two steps in the same order and report 69,984 encounters; the small difference (11 encounters) is not yet explained. One candidate: the raw file has no dates, so "first encounter" is approximated by the lowest `encounter_id`.
